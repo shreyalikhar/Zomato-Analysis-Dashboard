@@ -1,2 +1,2 @@
-# Zomato-Analysis-Dashboard
-This project presents an interactive Zomato Analytics Dashboard developed using Power BI to analyze restaurant data and uncover meaningful insights. The dashboard helps understand restaurant distribution, customer preferences, pricing patterns, and ratings across different locations.
+# Zomato-Analysis-Dashboard (Interactive Dashboard creation using Power BI)
+The Zomato Analytics Dashboard is a data visualization project built using Power BI to analyze restaurant data from Zomato. The dashboard provides insights into restaurant distribution, customer ratings, pricing, and service availability to support data-driven decision making.
